@@ -16,7 +16,191 @@
 </head>
 
 <body>
-  <h1>Hello World!</h1>
+  <div class="wrapper">
+    <main class="app">
+      <div class="status-bar">
+        <time class="status-bar__time" datetime="12:45">12:45</time>
+        <div class="status-bar__container">
+          <div class="status-bar__cell-service">
+            <img src="./images/icons/connection.svg" alt="Сell service" class="status-bar__icon">
+          </div>
+          <div class="status-bar__wifi">
+            <img src="./images/icons/wi-fi.svg" alt="Wi-Fi" class="status-bar__icon">
+          </div>
+          <div class="status-bar__battery">
+            <img src="./images/icons/battery.svg" alt="Battery" class="status-bar__icon">
+          </div>
+        </div>
+      </div>
+      <div class="toolbar">
+        <div class="toolbar__avatar">
+          <img class="toolbar__image" src="./images/jpeg/05.jpg" alt="Avatar">
+        </div>
+        <div class="toolbar__filter">
+          <span class="toolbar__element"></span>
+          <div class="toolbar__month">October</div>
+        </div>
+        <div class="toolbar__notifications">
+          <img src="./images/icons/notification.svg" alt="Notifications">
+        </div>
+      </div>
+      <section class="balance">
+        <div class="balance__title">
+          Account Balance
+        </div>
+        <p class="balance__value">$9400</p>
+      </section>
+      <div class="accounting">
+        <div class="accounting__item accounting__income">
+          <div class="accounting__image">
+            <img src="./images/icons/income.svg" width="32px" height="32px" alt="Income"
+              class="accounting__icon accounting__icon--green">
+          </div>
+          <div class="accounting__info">
+            <div class="accounting__title">
+              Income
+            </div>
+            <p class="accounting__value">
+              $5000
+            </p>
+          </div>
+        </div>
+        <div class="accounting__item accounting__expense">
+          <div class="accounting__image">
+            <img src="./images/icons/expense.svg" width="32px" height="30px" alt="Expense"
+              class="accounting__icon accounting__icon--red">
+          </div>
+          <div class="accounting__info">
+            <div class="accounting__title">
+              Expense
+            </div>
+            <p class="accounting__value">
+              $1200
+            </p>
+          </div>
+        </div>
+      </div>
+      <section class="spend-frequency">
+        <h1 class="spend-frequency__title title">
+          Spend Frequency
+        </h1>
+        <div class="spend-frequency__graph">
+          <img src="./images/icons/graph.svg" class="spend-frequency__icon" alt="Graph">
+        </div>
+        <ul class="spend-frequency__filters">
+          <li class="spend-frequency__filter spend-frequency__filter--active">
+            <a class="spend-frequency__link spend-frequency__link--active" href="#">Today</a>
+          </li>
+          <li class="spend-frequency__filter">
+            <a class="spend-frequency__link" href="#">Week</a>
+          </li>
+          <li class="spend-frequency__filter">
+            <a class="spend-frequency__link" href="#">Month</a>
+          </li>
+          <li class="spend-frequency__filter">
+            <a class="spend-frequency__link" href="#">Year</a>
+          </li>
+        </ul>
+      </section>
+      <section class="recent-transactions">
+        <div class="recent-transactions__container">
+          <h1 class="recent-transactions__title title">
+            Recent Transactions
+          </h1>
+          <button class="recent-transactions__btn">
+            See All
+          </button>
+        </div>
+        <div class="recent-transactions__list">
+          <div class="transaction">
+            <div class="transaction__image transaction__image--yellow">
+              <img src="./images/icons/shopping_bag.svg" class="transaction__icon" alt="Shopping Bag">
+            </div>
+            <div class="transaction__info">
+              <h2 class="transaction__name">
+                Shopping
+              </h2>
+              <p class="transaction__desc transaction__info-desc">
+                Buy some grocery
+              </p>
+            </div>
+            <div class="transaction__meta">
+              <div class="transaction__amount">-$120</div>
+              <time datetime="10:00" class="transaction__time transaction__desc">10:00 AM
+            </div>
+          </div>
+          <div class="transaction">
+            <div class="transaction__image transaction__image--purple">
+              <img src="./images/icons/recurring_bill.svg" class="transaction__icon" alt="Recurring bill">
+            </div>
+            <div class="transaction__info">
+              <h2 class="transaction__name">
+                Subscription
+              </h2>
+              <p class="transaction__desc transaction__info-desc">
+                Disney + Annual..
+              </p>
+            </div>
+            <div class="transaction__meta">
+              <div class="transaction__amount">-$80</div>
+              <time datetime="03:30" class="transaction__time transaction__desc">03:30 PM
+            </div>
+          </div>
+          <div class="transaction">
+            <div class="transaction__image transaction__image--red">
+              <img src="./images/icons/restaurant.svg" class="transaction__icon" alt="Restaurant">
+            </div>
+            <div class="transaction__info">
+              <h2 class="transaction__name">
+                Food
+              </h2>
+              <p class="transaction__desc transaction__info-desc">
+                Buy a ramen
+              </p>
+            </div>
+            <div class="transaction__meta">
+              <div class="transaction__amount">-$32</div>
+              <time datetime="07:30" class="transaction__time transaction__desc">07:30 PM</time>
+            </div>
+          </div>
+        </div>
+      </section>
+      <nav class="navigation">
+        <div class="navigation__btn">
+          <div class="navigation__line navigation__line--first"></div>
+          <div class="navigation__line navigation__line--second"></div>
+        </div>
+
+        <ul class="navigation__list">
+          <li class="navigation__item">
+            <div class="navigation__image">
+              <img src="./images/icons/home.svg" alt="Home" class="navigation__icon">
+            </div>
+            <div class="navigation__name navigation__name--active">Home</div>
+          </li>
+          <li class="navigation__item">
+            <div class="navigation__image">
+              <img src="./images/icons/transaction.svg" alt="Transaction" class="navigation__icon">
+            </div>
+            <div class="navigation__name">Transaction</div>
+          </li>
+          <li class="navigation__item">
+            <div class="navigation__image">
+              <img src="./images/icons/pie_chart.svg" alt="Budget" class="navigation__icon">
+            </div>
+            <div class="navigation__name">Budget</div>
+          </li>
+          <li class="navigation__item">
+            <div class="navigation__image">
+              <img src="./images/icons/user.svg" alt="Profile" class="navigation__icon">
+            </div>
+            <div class="navigation__name">Profile</div>
+          </li>
+        </ul>
+      </nav>
+      <div class="home-indicator"></div>
+    </main>
+  </div>
 </body>
 
 </html>
