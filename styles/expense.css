@@ -1,0 +1,260 @@
+@import url(./main.css);
+
+body {
+  color: var(--base-light-color);
+}
+
+.status-bar {
+  padding-inline: 12px;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.app {
+  width: 100%;
+  max-width: 407px;
+  height: 812px;
+  overflow: hidden;
+}
+
+.app--red {
+  padding-inline: 1rem;
+  padding-bottom: 40px;
+  background-color: var(--red-color-100);
+}
+
+.app--white {
+  position: relative;
+  z-index: 1;
+
+  margin-top: -24px;
+  padding: 32px 1rem 0;
+
+  background-color: var(--base-light-color);
+  border-radius: 24px 24px 0 0;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+
+  background: none;
+  margin-top: 16px;
+  padding: 0;
+}
+
+.arrow {
+  cursor: pointer;
+}
+
+.navigation__name {
+  margin-left: 102px;
+  font-size: var(--global-size);
+  font-weight: var(--font-weight-semi-bold);
+  color: var(--base-light-color);
+}
+
+.how-much {
+  margin-top: 59px;
+}
+
+.how-much__title {
+  display: inline-block;
+  color: var(--light-color-20);
+  font-size: var(--global-size);
+  font-weight: var(--font-weight-semi-bold);
+  opacity: 64%;
+}
+
+.how-much__amount {
+  height: 77px;
+  width: 85px;
+  color: var(--light-color-20);
+  font-weight: var(--font-weight-semi-bold);
+  font-size: var(--text-xxl);
+}
+
+.expense-form {
+  margin-top: 1rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+  background-color: var(--base-light-color);
+}
+
+.select-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.form__input {
+  width: 100%;
+  height: 56px;
+
+  padding-inline: 1rem;
+
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  background-color: var(--base-light-color);
+
+  color: var(--gray-color-20);
+  font-size: var(--base-size);
+  font-weight: var(--font-weight-regular);
+
+  outline: none;
+}
+
+.select-wrapper::after {
+  content: "";
+
+  position: absolute;
+  top: 50%;
+  right: 20px;
+
+  width: 10px;
+  height: 10px;
+
+  border-right: 2px solid var(--gray-color-20);
+  border-bottom: 2px solid var(--gray-color-20);
+
+  transform: translateY(-65%) rotate(45deg);
+
+  pointer-events: none;
+}
+
+.expense-form__btn {
+  margin-top: 24px;
+}
+
+.attachment {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-block: 15px;
+
+  border-radius: 14px;
+  border: 1px solid var(--border-color);
+
+  background-color: var(--base-light-color);
+}
+
+.attachment__input {
+  display: none;
+}
+
+.attachment__image {
+  margin-right: 17px;
+}
+
+.attachment__text {
+  font-size: var(--base-size);
+  font-weight: var(--font-weight-regular);
+  color: var(--gray-color-20);
+}
+
+.expense-form__repeat {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 10px 16px;
+}
+.expense-form__repeat-title {
+  color: var(--dark-color-25);
+  font-size: var(--base-size);
+  font-weight: var(--font-weight-medium);
+}
+.expense-form__repeat-desc {
+  color: var(--gray-color-20);
+  font-size: var(--text-extra-small);
+  font-weight: var(--font-weight-medium);
+  line-height: 16px;
+
+}
+
+.switch {
+  position: relative;
+
+  display: inline-block;
+
+  width: 42px;
+  height: 24px;
+  
+  cursor: pointer;
+}
+
+.switch__input {
+  position: absolute;
+
+  width: 1px;
+  height: 1px;
+
+  opacity: 0;
+}
+
+.switch__slider {
+  position: absolute;
+  inset: 0;
+
+  background-color: var(--purple-color-20);
+  border-radius: 100px;
+
+  transition: 0.2s;
+
+  /* width: 20px;
+  height: 20px;
+  background-color: var(--light-color-20); */
+}
+
+.switch__slider::before {
+  content: "";
+
+  position: absolute;
+  top: 2px;
+  left: 2px;
+
+  width: 20px;
+  height: 20px;
+
+  background-color: var(--base-light-color);
+  border-radius: 50%;
+
+  transition: 0.2s;
+}
+
+.switch__input:checked
+  + .switch__slider {
+  background-color: #7c5cff;
+}
+
+.switch__input:checked
+  + .switch__slider::before {
+  transform: translateX(18px);
+}
+
+.expense-form__btn {
+  color: var(--light-color-20);
+  font-size: var(--global-size);
+  font-weight: var(--font-weight-semi-bold);
+
+  border: none;
+  border-radius: 16px;
+
+  background-color: var(--accent-purple-color);
+
+  padding-block: 17px;
+}
+
+

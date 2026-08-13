@@ -1,0 +1,7 @@
+@import url(./expense.css);
+
+.app--green {
+  padding-inline: 1rem;
+  padding-bottom: 40px;
+  background-color: var(--gren-color);
+}

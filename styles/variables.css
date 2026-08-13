@@ -1,0 +1,38 @@
+:root {
+  --gren-color: #00A86B;
+  --red-color-200: #FF383C;
+  --red-color-100: #FD3C4A;
+  --red-color-20: #FDD5D7;
+  --accent-purple-color: #7F3DFF;
+  --purple-color-20: #EEE5FF;
+  --yellow-color: #FCAC12;
+  --yellow-color-20: #FCEED4;
+  --base-gray-color: #C6C6C6;
+  --gray-color-20: #91919F;
+  --base-light-color: #FFFFFF;
+  --light-color-20: #FCFCFC;
+  --dark-color: #000000;
+  --base-dark-color: #161719;
+  --dark-color-100: #0D0E0F;
+  --dark-color-50: #212325;
+  --dark-color-25: #292B2D;
+  --border-color: #F1F1FA;
+  --border-btn-color: #DFDFDF;
+
+  --text-xxl: 4rem; /* 64 px */
+  --text-xl: 2.5rem; /* 40 px */
+  --text-l: 1.375rem; /* 22 px */
+  --global-size: 1.125rem; /* 18 px */
+  --base-size: 1rem; /* 16 px */
+  --time-size: 0.938rem; /* 15 px */
+  --text-small: 0.875rem; /* 14 px */
+  --text-extra-small: 0.813rem; /* 13 px */
+  --text-big-small: 0.625rem; /* 10 px */
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semi-bold: 600;
+  --font-weight-bold: 700;
+
+  --global-font-family: "Inter", sans-serif;
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../styles/variables.css">
+  <link rel="stylesheet" href="../styles/normalize.css">
+  <link rel="stylesheet" href="../styles/expense.css">
+  <title>Expense</title>
+</head>
+
+<body>
+  <div class="wrapper">
+    <main class="app">
+      <div class="app--red">
+        <div class="container">
+          <div class="status-bar">
+            <time id="time" class="status-bar__time" datetime="">12:45
+            </time>
+            <div class="status-bar__container">
+              <div class="status-bar__cell-service">
+                <img src="../images/icons/combined_shape_light.svg" alt="Сell service" class="status-bar__icon">
+              </div>
+              <div class="status-bar__wifi">
+                <img src="../images/icons/wi_fi_light.svg" alt="Wi-Fi" class="status-bar__icon">
+              </div>
+              <div class="status-bar__battery">
+                <img src="../images/icons/battery_light.svg" alt="Battery" class="status-bar__icon">
+              </div>
+            </div>
+          </div>
+          <nav class="navigation">
+            <div class="arrow">
+              <img src="../images/icons/arrow.svg" alt="Arrow" class="arrow__icon">
+            </div>
+            <p class="navigation__name">
+              Expense
+            </p>
+          </nav>
+          <section class="how-much">
+            <h1 class="how-much__title">How much?</h1>
+            <p class="how-much__amount">$0</p>
+          </section>
+        </div>
+      </div>
+      <div class="app--white">
+        <form action="#" class="expense-form form">
+          <div class="select-wrapper">
+            <select class="expense-form__select-category form__input" name="category" id="category">
+              <option value="" hidden>Category</option>
+              <option value="food">Food</option>
+              <option value="entertainments">Entertainments</option>
+              <option value="transport">Transport</option>
+              <option value="health">Health</option>
+              <option value="education">Education</option>
+            </select>
+          </div>
+          <input placeholder="Description" class="expense-form__description form__input" name="description"
+            id="description" />
+          <div class="select-wrapper">
+            <select class="expense-form__select-wallet form__input" name="wallet" id="wallet">
+              <option value="" hidden>Wallet</option>
+              <option value="food">First wallet</option>
+              <option value="entertainments">Second wallet</option>
+            </select>
+          </div>
+          <label class="expense-form__attachment attachment">
+            <input type="file" name="attachment" id="attachment"
+              class="expense-form__attachment-input attachment__input" />
+
+            <div class="expense-form__attachment-image attachment__image">
+              <img src="../images/icons/attachment.svg" alt="Attachment Icon"
+                class="expense-form__attachment-icon attachment__icon">
+            </div>
+
+            <span class="expense-form__attachment-text attachment__text">Add attachment</span>
+          </label>
+          <div class="expense-form__repeat">
+            <div class="expense-form__repeat-info">
+              <div class="expense-form__repeat-title">
+                Repeat
+              </div>
+              <div class="expense-form__repeat-desc">
+                Repeat transaction
+              </div>
+            </div>
+            <label class="expense-form__repeat-switch switch">
+              <input class="expense-form__repeat-input switch__input" type="checkbox" name="repeat" id="repeat" />
+              <span class="expense-form__repeat-slider switch__slider"></span>
+            </label>
+          </div>
+          <button class="expense-form__btn" type="submit">Continue</button>
+        </form>
+        <div class="home-indicator"></div>
+      </div>
+    </main>
+  </div>
+</body>
+
+</html>

@@ -4,44 +4,47 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="./styles/main.css">
-  <link rel="stylesheet" href="./styles/normalize.css">
+  <link rel="stylesheet" href="../styles/variables.css">
+  <link rel="stylesheet" href="../styles/normalize.css">
+  <link rel="stylesheet" href="../styles/main.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
     rel="stylesheet">
-  <script src="./js/main.js" type="module" defer></script>
+  <script src="../js/main.js" type="module" defer></script>
   <title>Expense & Income Tracker</title>
 </head>
 
 <body>
   <div class="wrapper">
-    <main class="app">
+    <main class="expense">
       <div class="status-bar">
         <time class="status-bar__time" datetime="12:45">12:45</time>
         <div class="status-bar__container">
           <div class="status-bar__cell-service">
-            <img src="./images/icons/connection.svg" alt="Сell service" class="status-bar__icon">
+            <img src="../images/icons/connection.svg" alt="Сell service" class="status-bar__icon">
           </div>
           <div class="status-bar__wifi">
-            <img src="./images/icons/wi-fi.svg" alt="Wi-Fi" class="status-bar__icon">
+            <img src="../images/icons/wi-fi.svg" alt="Wi-Fi" class="status-bar__icon">
           </div>
           <div class="status-bar__battery">
-            <img src="./images/icons/battery.svg" alt="Battery" class="status-bar__icon">
+            <img src="../images/icons/battery.svg" alt="Battery" class="status-bar__icon">
           </div>
         </div>
       </div>
       <div class="toolbar">
-        <div class="toolbar__avatar">
-          <img class="toolbar__image" src="./images/jpeg/05.jpg" alt="Avatar">
-        </div>
+        <a class="toolbar__profile-link" href="./expense.html">
+          <div class="toolbar__avatar">
+            <img class="toolbar__image" src="../images/jpeg/05.jpg" alt="Avatar">
+          </div>
+        </a>
         <div class="toolbar__filter">
           <span class="toolbar__element"></span>
           <div class="toolbar__month">October</div>
         </div>
         <div class="toolbar__notifications">
-          <img src="./images/icons/notification.svg" alt="Notifications">
+          <img src="../images/icons/notification.svg" alt="Notifications">
         </div>
       </div>
       <section class="balance">
@@ -53,7 +56,7 @@
       <div class="accounting">
         <div class="accounting__item accounting__income">
           <div class="accounting__image">
-            <img src="./images/icons/income.svg" width="32px" height="32px" alt="Income"
+            <img src="../images/icons/income.svg" width="32px" height="32px" alt="Income"
               class="accounting__icon accounting__icon--green">
           </div>
           <div class="accounting__info">
@@ -67,7 +70,7 @@
         </div>
         <div class="accounting__item accounting__expense">
           <div class="accounting__image">
-            <img src="./images/icons/expense.svg" width="32px" height="30px" alt="Expense"
+            <img src="../images/icons/expense.svg" width="32px" height="30px" alt="Expense"
               class="accounting__icon accounting__icon--red">
           </div>
           <div class="accounting__info">
@@ -85,7 +88,7 @@
           Spend Frequency
         </h1>
         <div class="spend-frequency__graph">
-          <img src="./images/icons/graph.svg" class="spend-frequency__icon" alt="Graph">
+          <img src="../images/icons/graph.svg" class="spend-frequency__icon" alt="Graph">
         </div>
         <ul class="spend-frequency__filters">
           <li class="spend-frequency__filter spend-frequency__filter--active">
@@ -114,7 +117,7 @@
         <div class="recent-transactions__list">
           <div class="transaction">
             <div class="transaction__image transaction__image--yellow">
-              <img src="./images/icons/shopping_bag.svg" class="transaction__icon" alt="Shopping Bag">
+              <img src="../images/icons/shopping_bag.svg" class="transaction__icon" alt="Shopping Bag">
             </div>
             <div class="transaction__info">
               <h2 class="transaction__name">
@@ -131,7 +134,7 @@
           </div>
           <div class="transaction">
             <div class="transaction__image transaction__image--purple">
-              <img src="./images/icons/recurring_bill.svg" class="transaction__icon" alt="Recurring bill">
+              <img src="../images/icons/recurring_bill.svg" class="transaction__icon" alt="Recurring bill">
             </div>
             <div class="transaction__info">
               <h2 class="transaction__name">
@@ -148,7 +151,7 @@
           </div>
           <div class="transaction">
             <div class="transaction__image transaction__image--red">
-              <img src="./images/icons/restaurant.svg" class="transaction__icon" alt="Restaurant">
+              <img src="../images/icons/restaurant.svg" class="transaction__icon" alt="Restaurant">
             </div>
             <div class="transaction__info">
               <h2 class="transaction__name">
@@ -174,25 +177,25 @@
         <ul class="navigation__list">
           <li class="navigation__item">
             <div class="navigation__image">
-              <img src="./images/icons/home.svg" alt="Home" class="navigation__icon">
+              <img src="../images/icons/home.svg" alt="Home" class="navigation__icon">
             </div>
             <div class="navigation__name navigation__name--active">Home</div>
           </li>
           <li class="navigation__item">
             <div class="navigation__image">
-              <img src="./images/icons/transaction.svg" alt="Transaction" class="navigation__icon">
+              <img src="../images/icons/transaction.svg" alt="Transaction" class="navigation__icon">
             </div>
             <div class="navigation__name">Transaction</div>
           </li>
           <li class="navigation__item">
             <div class="navigation__image">
-              <img src="./images/icons/pie_chart.svg" alt="Budget" class="navigation__icon">
+              <img src="../images/icons/pie_chart.svg" alt="Budget" class="navigation__icon">
             </div>
             <div class="navigation__name">Budget</div>
           </li>
           <li class="navigation__item">
             <div class="navigation__image">
-              <img src="./images/icons/user.svg" alt="Profile" class="navigation__icon">
+              <img src="../images/icons/user.svg" alt="Profile" class="navigation__icon">
             </div>
             <div class="navigation__name">Profile</div>
           </li>
